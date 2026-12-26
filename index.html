@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; worker-src 'self'; connect-src 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#11111d">
+    <title>ANTI · Cửa thử</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="./logic.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">
+          <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true">
+            <path d="M3 25V12a10 10 0 0 1 20 0v13" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M8 25V13a5 5 0 0 1 5-5v14Z" fill="currentColor"/>
+          </svg>
+          ANTI
+        </div>
+        <span class="version">Bản thử 0</span>
+      </header>
+
+      <section aria-labelledby="title">
+        <img class="scene" alt="" src="./door.svg" width="360" height="264">
+        <div aria-live="polite" aria-atomic="true">
+          <h1 id="title">Cửa thử TikTok</h1>
+          <p id="detail">Cần bật JavaScript để dùng hai nút.</p>
+        </div>
+      </section>
+
+      <div class="actions" id="actions" hidden>
+        <button type="button" id="home" class="primary">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m3 10 9-7 9 7v9a2 2 0 0 1-2 2h-4v-8H9v8H5a2 2 0 0 1-2-2z"/>
+          </svg>
+          Thôi, không mở nữa
+        </button>
+        <button type="button" id="ticket">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 5h16a1 1 0 0 1 1 1v3a3 3 0 0 0 0 6v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a3 3 0 0 0 0-6V6a1 1 0 0 1 1-1ZM15 5v2m0 4v2m0 4v2"/>
+          </svg>
+          Lấy vé 5 phút
+        </button>
+      </div>
+      <a id="retry" class="primary" href="./index.html#app=tiktok" hidden>Mở lại cửa TikTok</a>
+    </main>
+  </body>
+</html>

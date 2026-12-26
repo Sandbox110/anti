@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 264" fill="none">
+  <defs>
+    <radialGradient id="dusk">
+      <stop stop-color="#bd7794" stop-opacity=".56"/>
+      <stop offset=".55" stop-color="#815eaf" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#765ca9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#ec9796"/>
+      <stop offset=".52" stop-color="#ffcb9a"/>
+      <stop offset="1" stop-color="#ffe5b0"/>
+    </linearGradient>
+    <linearGradient id="frame" x2=".6" y2="1">
+      <stop stop-color="#c8a3cc"/>
+      <stop offset=".5" stop-color="#765d96"/>
+      <stop offset="1" stop-color="#3c335e"/>
+    </linearGradient>
+    <linearGradient id="path" x2="0" y2="1">
+      <stop stop-color="#fff1bc"/>
+      <stop offset=".42" stop-color="#ffa98f"/>
+      <stop offset=".8" stop-color="#ad7dab"/>
+      <stop offset="1" stop-color="#64577f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#493b6b"/>
+      <stop offset=".72" stop-color="#27233f"/>
+      <stop offset="1" stop-color="#27233f" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="fade">
+      <stop offset=".66" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="edge">
+      <ellipse cx="180" cy="133" rx="181" ry="136" fill="url(#fade)"/>
+    </mask>
+    <path id="star" d="M0-5Q.5-.5 4 0Q.5.5 0 5Q-.5.5-4 0Q-.5-.5 0-5" fill="#ffdbb4"/>
+    <path id="grass" d="M0 0Q-4-10-12-12L-3 0Q-4-15 0-22L1-1Q4-14 10-16L3 0Z"/>
+  </defs>
+  <ellipse cx="180" cy="128" rx="174" ry="126" fill="url(#dusk)"/>
+  <g stroke="#b9a3df" opacity=".32" stroke-width=".8">
+    <path d="M75 156a105 105 0 1 1 210 0" stroke-dasharray="1 6" stroke-linecap="round"/>
+    <path d="M104 157a76 76 0 0 1 152 0" opacity=".4"/>
+  </g>
+  <path d="M249 34a15 15 0 1 0 15 21 17 17 0 0 1-15-21" fill="#ffdaaf"/>
+  <use href="#star" x="100" y="65"/>
+  <use href="#star" x="58" y="125"/>
+  <use href="#star" x="181" y="32"/>
+  <use href="#star" x="292" y="102"/>
+  <use href="#star" x="230" y="92"/>
+  <g fill="#f9dcec">
+    <circle cx="74" cy="81" r="1.5"/><circle cx="129" cy="38" r="1"/>
+    <circle cx="275" cy="72" r="1"/><circle cx="109" cy="110" r="1.4"/>
+    <circle cx="213" cy="61" r="1.25"/><circle cx="309" cy="131" r="1.5"/>
+    <circle cx="46" cy="100" r="1"/><circle cx="153" cy="64" r="1.5"/>
+    <circle cx="255" cy="120" r="1.4"/><circle cx="202" cy="20" r="1"/>
+  </g>
+  <g mask="url(#edge)">
+    <path d="M0 141Q56 115 117 145T234 151T360 134V235H0" fill="#50426f"/>
+    <path d="M0 161Q81 177 140 148T270 155T360 131V210H0" fill="#796093"/>
+    <path d="M0 139Q78 137 140 164L194 172Q284 146 360 161V212H0" fill="#352f53"/>
+    <path d="M0 197Q167 123 360 191V264H0" fill="url(#ground)"/>
+    <path d="M139 166V107a39 39 0 0 1 78 0v59" fill="url(#frame)"/>
+    <path d="M146 166V108a36 36 0 0 1 72 0v58" fill="#3b2f56"/>
+    <path d="M151 166V109a31 31 0 0 1 62 0v57" fill="url(#sky)" stroke="#ffdea4" stroke-width="1.4"/>
+    <circle cx="182" cy="128" r="15" fill="#fff5ca"/>
+    <path d="M151 128q15 0 31 10t31-4v32h-62" fill="#faad88"/>
+    <path d="M151 148q29-2 42-10t20-9v37h-62" fill="#dc8385"/>
+    <path d="M151 143q34 0 62 14v9h-62" fill="#b76e83"/>
+    <path d="M151 165q28-10 62-10v11h-62" fill="#fda88b"/>
+    <path d="M151 165V109a31 31 0 0 1 22-30l-1 79Z" fill="#7d4765"/>
+    <path d="M151 165V109a31 31 0 0 1 19-29v77Z" fill="#543954"/>
+    <circle cx="165" cy="126" r="1.7" fill="#ffdbab"/>
+    <path d="M151 166h62c49 19-113 31-53 47 36 10 73 9 108 32l-89 19c-8-31-118-37-71-63 30-16 100-23 43-35" fill="url(#path)"/>
+    <path d="M0 167q52-3 116 25-49 16-36 50L0 234M360 159q-91 14-165 43 93 7 110 53l55-5" fill="#211f36"/>
+    <g fill="#211f36">
+      <use href="#grass" transform="translate(77 182) rotate(-17) scale(1.4)"/>
+      <use href="#grass" transform="translate(91 185) scale(.8)"/>
+      <use href="#grass" transform="translate(255 184) rotate(4)"/>
+      <use href="#grass" transform="translate(274 181) rotate(12) scale(1.7)"/>
+    </g>
+    <g stroke="#ffd293" stroke-width="2.6" stroke-linecap="round">
+      <path d="m111 171 1-2m13 5v-1m-20-10-1-2m133 13 1-1m-7 1v-1m22-14 1-2m-112 37v1m64 18 1-1"/>
+    </g>
+  </g>
+</svg>

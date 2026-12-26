@@ -1,0 +1,29 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="vn.anti.gate" android:versionCode="1" android:versionName="0.1">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+    <queries>
+        <package android:name="com.ss.android.ugc.trill"/>
+        <package android:name="com.zhiliaoapp.musically"/>
+    </queries>
+    <application android:label="ANTI" android:icon="@drawable/icon"
+        android:theme="@style/Anti" android:allowBackup="false"
+        android:usesCleartextTraffic="false">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".GateActivity" android:exported="false"
+            android:taskAffinity="vn.anti.gate.prompt" android:launchMode="singleTask"
+            android:excludeFromRecents="true" android:noHistory="true"/>
+        <service android:name=".GateService" android:exported="true"
+            android:label="ANTI" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice"
+                android:resource="@xml/service"/>
+        </service>
+    </application>
+</manifest>

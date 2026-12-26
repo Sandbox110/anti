@@ -1,2 +1,9 @@
 # Bản chép riêng sang điện thoại cho Phần 0
 /Ban-thu/
+/.android-tools/
+/android/build/
+/android/local.properties
+*.jks
+*.keystore
+*.apk
+*.apk.idsig
